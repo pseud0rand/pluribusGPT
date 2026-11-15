@@ -1,0 +1,6 @@
+torch>=2.0
+numpy
+msgpack
+tiktoken
+pytest
+pytest-asyncio
